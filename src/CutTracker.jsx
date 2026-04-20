@@ -16,7 +16,7 @@ function getAllDates() {
 }
 
 const ALL_DATES = getAllDates();
-const SUPPLEMENTS = ["Vit C", "Magnesium", "Collagen", "Creatine"];
+const SUPPLEMENTS = ["Vitamins", "Magnesium", "Collagen", "Creatine"];
 const WEEKLY_SUPPS = ["Vit D3"];
 const WORKOUT_TYPES = ["Push", "Pull", "Legs", "Full Body", "Cardio", "Rest"];
 const MOOD_OPTS = ["😤 Locked in", "😐 Neutral", "😩 Off day", "🔥 Peak"];
